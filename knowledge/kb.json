@@ -4202,6 +4202,18 @@
         }
       ]
     },
+    "VIFC-DN": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "rounds": [
+        {
+          "date": "2026-11-29",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "VIMC": {
       "count": 1,
       "first_seen": "2026-07-21",
@@ -6100,9 +6112,9 @@
       "notes": []
     },
     "Chuyển đổi số": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-07-30",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Chuyển đổi số ngân hàng": {
@@ -7386,9 +7398,9 @@
       "notes": []
     },
     "Chính sách thương mại": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Chính sách tiền tệ": {
@@ -8237,6 +8249,12 @@
       "last_seen": "2026-10-13",
       "notes": []
     },
+    "Phát triển kinh tế địa phương": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "notes": []
+    },
     "Phân bổ tài sản": {
       "count": 1,
       "first_seen": "2026-08-15",
@@ -8718,9 +8736,9 @@
       "notes": []
     },
     "Tài chính ngân hàng": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-07-24",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Tài chính tiêu dùng": {
@@ -8973,6 +8991,12 @@
       "count": 21,
       "first_seen": "2026-07-24",
       "last_seen": "2026-11-26",
+      "notes": []
+    },
+    "Đầu tư hạ tầng": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Đầu tư nước ngoài": {
