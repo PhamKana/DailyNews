@@ -179,9 +179,9 @@
       ]
     },
     "Agribank": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-01",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -200,6 +200,11 @@
         },
         {
           "date": "2026-11-08",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-01",
           "investors": [],
           "round": null
         }
@@ -7409,9 +7414,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 77,
+      "count": 78,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8170,6 +8175,12 @@
       "last_seen": "2026-08-31",
       "notes": []
     },
+    "Nợ xấu": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "notes": []
+    },
     "OOD / Long-tailed learning": {
       "count": 1,
       "first_seen": "2026-06-26",
@@ -8687,9 +8698,9 @@
       "notes": []
     },
     "Thị trường vốn": {
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Thị trường xăng dầu": {
@@ -8963,9 +8974,9 @@
       "notes": []
     },
     "Xuất khẩu nông sản": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-08-10",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Xuất khẩu thủy sản": {
