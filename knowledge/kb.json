@@ -4462,9 +4462,9 @@
       ]
     },
     "Vingroup": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-03",
       "rounds": [
         {
           "date": "2026-07-22",
@@ -4498,6 +4498,11 @@
         },
         {
           "date": "2026-11-09",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-03",
           "investors": [],
           "round": null
         }
@@ -7414,9 +7419,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 78,
+      "count": 79,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8122,9 +8127,9 @@
       "notes": []
     },
     "Nâng hạng thị trường": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-08-28",
-      "last_seen": "2026-09-27",
+      "last_seen": "2026-12-03",
       "notes": []
     },
     "Nông nghiệp": {
@@ -8566,9 +8571,9 @@
       "notes": []
     },
     "Thanh khoản ngân hàng": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-09-11",
+      "last_seen": "2026-12-03",
       "notes": []
     },
     "Thanh khoản thị trường": {
@@ -9004,9 +9009,9 @@
       "notes": []
     },
     "Đầu tư FDI": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-09-18",
+      "last_seen": "2026-12-03",
       "notes": []
     },
     "Đầu tư công": {
