@@ -37,12 +37,17 @@
       ]
     },
     "ACB": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-11-01",
+      "last_seen": "2026-12-04",
       "rounds": [
         {
           "date": "2026-11-01",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-04",
           "investors": [],
           "round": null
         }
@@ -2213,6 +2218,18 @@
         }
       ]
     },
+    "LPBank": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "rounds": [
+        {
+          "date": "2026-12-04",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Leapmotor": {
       "count": 1,
       "first_seen": "2026-08-15",
@@ -2678,6 +2695,18 @@
       "rounds": [
         {
           "date": "2026-08-06",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "NCB": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "rounds": [
+        {
+          "date": "2026-12-04",
           "investors": [],
           "round": null
         }
@@ -4462,9 +4491,9 @@
       ]
     },
     "Vingroup": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "rounds": [
         {
           "date": "2026-07-22",
@@ -4503,6 +4532,11 @@
         },
         {
           "date": "2026-12-03",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-04",
           "investors": [],
           "round": null
         }
@@ -7419,9 +7453,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 79,
+      "count": 80,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8048,6 +8082,12 @@
       "last_seen": "2026-09-24",
       "notes": []
     },
+    "M&A ngân hàng": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "notes": []
+    },
     "M&A quốc tế": {
       "count": 1,
       "first_seen": "2026-10-08",
@@ -8528,6 +8568,12 @@
       "last_seen": "2026-06-19",
       "notes": []
     },
+    "Sản xuất công nghiệp": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "notes": []
+    },
     "Số hóa quản lý": {
       "count": 1,
       "first_seen": "2026-08-05",
@@ -8985,9 +9031,9 @@
       "notes": []
     },
     "Xuất khẩu thủy sản": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-08-02",
-      "last_seen": "2026-08-06",
+      "last_seen": "2026-12-04",
       "notes": []
     },
     "Xuất nhập khẩu": {
