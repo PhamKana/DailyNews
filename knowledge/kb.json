@@ -1274,6 +1274,18 @@
         }
       ]
     },
+    "DFK Việt Nam": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "rounds": [
+        {
+          "date": "2026-12-04",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "DHL": {
       "count": 1,
       "first_seen": "2026-06-22",
@@ -1472,9 +1484,9 @@
       ]
     },
     "FPT": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-08-03",
-      "last_seen": "2026-11-01",
+      "last_seen": "2026-12-04",
       "rounds": [
         {
           "date": "2026-08-03",
@@ -1483,6 +1495,11 @@
         },
         {
           "date": "2026-11-01",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-04",
           "investors": [],
           "round": null
         }
@@ -2316,6 +2333,18 @@
         },
         {
           "date": "2026-11-30",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "MBB": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "rounds": [
+        {
+          "date": "2026-12-04",
           "investors": [],
           "round": null
         }
@@ -3859,6 +3888,18 @@
         },
         {
           "date": "2026-10-01",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "TCB": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "rounds": [
+        {
+          "date": "2026-12-04",
           "investors": [],
           "round": null
         }
@@ -6394,6 +6435,12 @@
       "last_seen": "2026-10-10",
       "notes": []
     },
+    "Hạ tầng thanh toán": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "notes": []
+    },
     "Hạ tầng vũ trụ": {
       "count": 1,
       "first_seen": "2026-08-26",
@@ -6875,9 +6922,9 @@
       "notes": []
     },
     "Thanh toán số": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-09-15",
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-04",
       "notes": []
     },
     "Thiết bị CNTT": {
@@ -7453,7 +7500,7 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 80,
+      "count": 81,
       "first_seen": "2026-07-19",
       "last_seen": "2026-12-04",
       "notes": []
@@ -8442,6 +8489,12 @@
       "last_seen": "2026-11-03",
       "notes": []
     },
+    "Quản trị rủi ro thuế": {
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "notes": []
+    },
     "Quản trị rủi ro thị trường": {
       "count": 1,
       "first_seen": "2026-07-25",
@@ -8695,9 +8748,9 @@
       "notes": []
     },
     "Thị trường chứng khoán": {
-      "count": 12,
+      "count": 13,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-04",
       "notes": []
     },
     "Thị trường dầu mỏ": {
@@ -9055,9 +9108,9 @@
       "notes": []
     },
     "Đầu tư FDI": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "notes": []
     },
     "Đầu tư công": {
