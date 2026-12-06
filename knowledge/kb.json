@@ -4326,6 +4326,18 @@
         }
       ]
     },
+    "VN-Index": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "rounds": [
+        {
+          "date": "2026-12-06",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "VNDirect": {
       "count": 2,
       "first_seen": "2026-09-25",
@@ -6497,6 +6509,12 @@
       "last_seen": "2026-08-17",
       "notes": []
     },
+    "Kinh tế tuần hoàn": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "notes": []
+    },
     "Knowledge Conflict Resolution for LLM": {
       "count": 1,
       "first_seen": "2026-06-19",
@@ -6921,6 +6939,12 @@
       "count": 1,
       "first_seen": "2026-06-22",
       "last_seen": "2026-06-22",
+      "notes": []
+    },
+    "Số hóa dữ liệu": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Terminal-based AI": {
@@ -7454,9 +7478,9 @@
       "notes": []
     },
     "Chuyển đổi số ngân hàng": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-09-29",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Chuyển đổi xanh": {
@@ -7526,9 +7550,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 82,
+      "count": 83,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8780,9 +8804,9 @@
       "notes": []
     },
     "Thị trường chứng khoán": {
-      "count": 13,
+      "count": 14,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Thị trường dầu mỏ": {
@@ -9110,9 +9134,9 @@
       "notes": []
     },
     "Xuất khẩu nông sản": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Xuất khẩu thủy sản": {
