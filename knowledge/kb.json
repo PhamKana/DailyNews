@@ -1593,6 +1593,18 @@
         }
       ]
     },
+    "Ford Việt Nam": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "rounds": [
+        {
+          "date": "2026-12-09",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Funding Societies": {
       "count": 1,
       "first_seen": "2026-06-19",
@@ -2770,6 +2782,18 @@
         }
       ]
     },
+    "Nafoods Group": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "rounds": [
+        {
+          "date": "2026-12-09",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Navegar": {
       "count": 1,
       "first_seen": "2026-06-26",
@@ -3356,6 +3380,18 @@
       "rounds": [
         {
           "date": "2026-08-24",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "PwC Việt Nam": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "rounds": [
+        {
+          "date": "2026-12-09",
           "investors": [],
           "round": null
         }
@@ -4392,9 +4428,9 @@
       ]
     },
     "VPBank": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-09-15",
+      "last_seen": "2026-12-09",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -4408,6 +4444,11 @@
         },
         {
           "date": "2026-09-15",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-09",
           "investors": [],
           "round": null
         }
@@ -7572,9 +7613,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 85,
+      "count": 86,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -7842,9 +7883,9 @@
       "notes": []
     },
     "FDI": {
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-08-04",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-09",
       "notes": []
     },
     "FDI Policy": {
@@ -8802,9 +8843,9 @@
       "notes": []
     },
     "Thương mại quốc tế": {
-      "count": 17,
+      "count": 18,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "notes": []
     },
     "Thương mại điện tử": {
@@ -9018,9 +9059,9 @@
       "notes": []
     },
     "Tín dụng ngân hàng": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-08-11",
-      "last_seen": "2026-10-24",
+      "last_seen": "2026-12-09",
       "notes": []
     },
     "Tín dụng quốc tế": {
