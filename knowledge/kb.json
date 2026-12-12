@@ -916,6 +916,18 @@
         }
       ]
     },
+    "Chứng khoán EVS": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "rounds": [
+        {
+          "date": "2026-12-12",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Chứng khoán HSC": {
       "count": 1,
       "first_seen": "2026-08-20",
@@ -4146,6 +4158,18 @@
       "rounds": [
         {
           "date": "2026-08-03",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "Thủy sản Việt Úc": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "rounds": [
+        {
+          "date": "2026-12-12",
           "investors": [],
           "round": null
         }
@@ -7613,9 +7637,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 86,
+      "count": 87,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -7643,9 +7667,9 @@
       "notes": []
     },
     "Chế biến sâu": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-10-08",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "Commodity Prices": {
@@ -9094,6 +9118,12 @@
       "last_seen": "2026-12-05",
       "notes": []
     },
+    "Tăng trưởng kinh tế vùng": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "notes": []
+    },
     "Tăng trưởng kinh tế địa phương": {
       "count": 1,
       "first_seen": "2026-07-21",
@@ -9197,9 +9227,9 @@
       "notes": []
     },
     "Xuất khẩu nông sản": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "Xuất khẩu thủy sản": {
