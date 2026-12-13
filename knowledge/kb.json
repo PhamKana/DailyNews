@@ -4564,9 +4564,9 @@
       ]
     },
     "Vietnam Airlines": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-13",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -4585,6 +4585,11 @@
         },
         {
           "date": "2026-11-08",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-13",
           "investors": [],
           "round": null
         }
@@ -7637,9 +7642,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 87,
+      "count": 88,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8021,9 +8026,9 @@
       "notes": []
     },
     "Hàng không": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-08-13",
-      "last_seen": "2026-08-13",
+      "last_seen": "2026-12-13",
       "notes": []
     },
     "Hạ tầng": {
@@ -8036,6 +8041,12 @@
       "count": 2,
       "first_seen": "2026-08-06",
       "last_seen": "2026-10-30",
+      "notes": []
+    },
+    "Hạ tầng năng lượng": {
+      "count": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "notes": []
     },
     "Hợp tác chiến lược": {
@@ -8867,9 +8878,9 @@
       "notes": []
     },
     "Thương mại quốc tế": {
-      "count": 18,
+      "count": 19,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-13",
       "notes": []
     },
     "Thương mại điện tử": {
