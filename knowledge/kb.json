@@ -2592,9 +2592,9 @@
       ]
     },
     "Meta": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-15",
       "rounds": [
         {
           "date": "2026-06-23",
@@ -2623,6 +2623,11 @@
         },
         {
           "date": "2026-10-28",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-15",
           "investors": [],
           "round": null
         }
@@ -7678,9 +7683,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 89,
+      "count": 90,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8164,9 +8169,9 @@
       "notes": []
     },
     "Kinh tế tuần hoàn": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-08-26",
-      "last_seen": "2026-08-26",
+      "last_seen": "2026-12-15",
       "notes": []
     },
     "Kinh tế tư nhân": {
@@ -8422,9 +8427,9 @@
       "notes": []
     },
     "Năng lượng": {
-      "count": 12,
+      "count": 13,
       "first_seen": "2026-07-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "notes": []
     },
     "Năng lượng hạt nhân": {
@@ -8914,9 +8919,9 @@
       "notes": []
     },
     "Thương mại quốc tế": {
-      "count": 19,
+      "count": 20,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-15",
       "notes": []
     },
     "Thương mại điện tử": {
