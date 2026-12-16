@@ -316,6 +316,18 @@
         }
       ]
     },
+    "Amway Việt Nam": {
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "rounds": [
+        {
+          "date": "2026-12-16",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Ancarat": {
       "count": 1,
       "first_seen": "2026-07-19",
@@ -7527,9 +7539,9 @@
       "notes": []
     },
     "Bất động sản": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-07-31",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "notes": []
     },
     "Can thiệp ngoại hối": {
@@ -7623,9 +7635,9 @@
       "notes": []
     },
     "Chuỗi cung ứng": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-16",
       "notes": []
     },
     "Chuỗi cung ứng khoáng sản": {
@@ -7677,9 +7689,9 @@
       "notes": []
     },
     "Chính sách thương mại": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-16",
       "notes": []
     },
     "Chính sách tiền tệ": {
