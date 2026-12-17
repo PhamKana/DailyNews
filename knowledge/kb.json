@@ -7635,9 +7635,9 @@
       "notes": []
     },
     "Chuỗi cung ứng": {
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "notes": []
     },
     "Chuỗi cung ứng khoáng sản": {
@@ -7695,9 +7695,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 90,
+      "count": 91,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8931,9 +8931,9 @@
       "notes": []
     },
     "Thương mại quốc tế": {
-      "count": 20,
+      "count": 21,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
       "notes": []
     },
     "Thương mại điện tử": {
@@ -9054,6 +9054,12 @@
       "count": 1,
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19",
+      "notes": []
+    },
+    "Trái phiếu doanh nghiệp": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
       "notes": []
     },
     "Trừng phạt kinh tế": {
@@ -9327,9 +9333,9 @@
       "notes": []
     },
     "Đầu tư công": {
-      "count": 23,
+      "count": 24,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "notes": []
     },
     "Đầu tư hạ tầng": {
