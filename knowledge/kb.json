@@ -341,9 +341,9 @@
       ]
     },
     "Anthropic": {
-      "count": 12,
+      "count": 13,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-07-18",
+      "last_seen": "2026-12-19",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -406,6 +406,11 @@
           "date": "2026-07-18",
           "investors": "N/A",
           "round": "N/A"
+        },
+        {
+          "date": "2026-12-19",
+          "investors": [],
+          "round": null
         }
       ]
     },
@@ -502,9 +507,9 @@
       ]
     },
     "BSR": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-08-07",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-12-19",
       "rounds": [
         {
           "date": "2026-08-07",
@@ -513,6 +518,11 @@
         },
         {
           "date": "2026-11-09",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-19",
           "investors": [],
           "round": null
         }
@@ -834,6 +844,18 @@
       "rounds": [
         {
           "date": "2026-11-15",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "Cao su Đồng Phú": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "rounds": [
+        {
+          "date": "2026-12-19",
           "investors": [],
           "round": null
         }
@@ -2830,6 +2852,18 @@
       "rounds": [
         {
           "date": "2026-12-09",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "Nam A Bank": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "rounds": [
+        {
+          "date": "2026-12-19",
           "investors": [],
           "round": null
         }
@@ -5197,6 +5231,12 @@
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19"
     },
+    "Anthropic": {
+      "count": 1,
+      "domain": "AI",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
     "Artificial Intelligence": {
       "count": 1,
       "domain": "General AI History",
@@ -6156,9 +6196,9 @@
   },
   "tech": {
     "AI": {
-      "count": 19,
+      "count": 20,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "AI Agent Control": {
@@ -7382,9 +7422,9 @@
       "notes": []
     },
     "AI Application Layer": {
-      "count": 37,
+      "count": 38,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "AI Confidence Gap": {
@@ -7724,9 +7764,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 92,
+      "count": 93,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8126,9 +8166,9 @@
       "notes": []
     },
     "Hạ tầng năng lượng": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "Hợp tác chiến lược": {
@@ -8678,9 +8718,9 @@
       "notes": []
     },
     "Quản trị doanh nghiệp": {
-      "count": 14,
+      "count": 15,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "Quản trị doanh nghiệp gia đình": {
