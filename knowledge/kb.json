@@ -4760,9 +4760,9 @@
       ]
     },
     "Vingroup": {
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-20",
       "rounds": [
         {
           "date": "2026-07-22",
@@ -4806,6 +4806,11 @@
         },
         {
           "date": "2026-12-04",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-20",
           "investors": [],
           "round": null
         }
@@ -7524,9 +7529,9 @@
       "notes": []
     },
     "An ninh năng lượng": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-20",
       "notes": []
     },
     "An toàn thực phẩm": {
@@ -7764,9 +7769,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 93,
+      "count": 94,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8742,9 +8747,9 @@
       "notes": []
     },
     "Quản trị rủi ro": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-07-26",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "notes": []
     },
     "Quản trị rủi ro danh mục": {
@@ -9354,9 +9359,9 @@
       "notes": []
     },
     "Xuất khẩu": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-10-24",
+      "last_seen": "2026-12-20",
       "notes": []
     },
     "Xuất khẩu công nghệ": {
