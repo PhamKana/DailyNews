@@ -654,6 +654,18 @@
         }
       ]
     },
+    "Bluemarq Group": {
+      "count": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "rounds": [
+        {
+          "date": "2026-12-23",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Boeing": {
       "count": 1,
       "first_seen": "2026-07-22",
@@ -4747,6 +4759,18 @@
         }
       ]
     },
+    "Vinacomin": {
+      "count": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "rounds": [
+        {
+          "date": "2026-12-23",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Vinamilk": {
       "count": 1,
       "first_seen": "2026-07-24",
@@ -7805,9 +7829,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 95,
+      "count": 96,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8783,9 +8807,9 @@
       "notes": []
     },
     "Quản trị rủi ro": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-07-26",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "notes": []
     },
     "Quản trị rủi ro danh mục": {
@@ -9119,9 +9143,9 @@
       "notes": []
     },
     "Thị trường vốn": {
-      "count": 10,
+      "count": 11,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-23",
       "notes": []
     },
     "Thị trường xăng dầu": {
@@ -9155,9 +9179,9 @@
       "notes": []
     },
     "Tiêu dùng nội địa": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-08-30",
-      "last_seen": "2026-08-30",
+      "last_seen": "2026-12-23",
       "notes": []
     },
     "Token Compression Skepticism": {
