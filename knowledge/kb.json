@@ -4000,6 +4000,18 @@
         }
       ]
     },
+    "Sông Đà Cao Cường": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "rounds": [
+        {
+          "date": "2026-12-24",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Sông Đà – Nha Trang": {
       "count": 1,
       "first_seen": "2026-09-12",
@@ -5369,10 +5381,10 @@
       "last_seen": "2026-06-23"
     },
     "Công nghiệp vật liệu": {
-      "count": 1,
-      "domain": "Vật liệu tiên tiến",
+      "count": 2,
+      "domain": "Sản xuất",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-08-15"
+      "last_seen": "2026-12-24"
     },
     "Công nghệ cao": {
       "count": 1,
@@ -6261,9 +6273,9 @@
   },
   "tech": {
     "AI": {
-      "count": 20,
+      "count": 21,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "AI Agent Control": {
@@ -7245,9 +7257,9 @@
       "notes": []
     },
     "Thanh toán số": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-09-15",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Thiết bị CNTT": {
@@ -7745,9 +7757,9 @@
       "notes": []
     },
     "Chuyển đổi số": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-07-30",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Chuyển đổi số doanh nghiệp": {
@@ -7829,9 +7841,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 96,
+      "count": 97,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8590,6 +8602,12 @@
       "last_seen": "2026-11-28",
       "notes": []
     },
+    "Năng suất lao động": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "notes": []
+    },
     "Nợ công": {
       "count": 1,
       "first_seen": "2026-08-20",
@@ -8687,9 +8705,9 @@
       "notes": []
     },
     "Phát triển doanh nghiệp": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-10-13",
-      "last_seen": "2026-10-13",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Phát triển kinh tế địa phương": {
@@ -9467,9 +9485,9 @@
       "notes": []
     },
     "Đầu tư công": {
-      "count": 25,
+      "count": 26,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Đầu tư hạ tầng": {
