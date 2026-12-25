@@ -3608,9 +3608,9 @@
       ]
     },
     "SJC": {
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-25",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -3654,6 +3654,11 @@
         },
         {
           "date": "2026-12-05",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-25",
           "investors": [],
           "round": null
         }
@@ -4387,6 +4392,18 @@
       "rounds": [
         {
           "date": "2026-12-14",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "Tổng công ty Lắp máy Việt Nam": {
+      "count": 1,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "rounds": [
+        {
+          "date": "2026-12-25",
           "investors": [],
           "round": null
         }
@@ -6273,9 +6290,9 @@
   },
   "tech": {
     "AI": {
-      "count": 21,
+      "count": 22,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "AI Agent Control": {
@@ -7841,9 +7858,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 97,
+      "count": 98,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8435,9 +8452,9 @@
       "notes": []
     },
     "Lạm phát": {
-      "count": 13,
+      "count": 14,
       "first_seen": "2026-07-23",
-      "last_seen": "2026-11-11",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "Lạm phát chi phí đẩy": {
@@ -8837,9 +8854,9 @@
       "notes": []
     },
     "Quản trị rủi ro ngân hàng": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "Quản trị rủi ro thuế": {
@@ -9082,6 +9099,12 @@
       "last_seen": "2026-10-17",
       "notes": []
     },
+    "Thương mại biên mậu": {
+      "count": 1,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "notes": []
+    },
     "Thương mại quốc tế": {
       "count": 21,
       "first_seen": "2026-08-08",
@@ -9242,6 +9265,12 @@
       "count": 1,
       "first_seen": "2026-10-16",
       "last_seen": "2026-10-16",
+      "notes": []
+    },
+    "Tài sản số": {
+      "count": 1,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "Tài sản trú ẩn": {
