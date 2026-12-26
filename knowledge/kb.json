@@ -184,9 +184,9 @@
       ]
     },
     "Agribank": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-26",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -210,6 +210,11 @@
         },
         {
           "date": "2026-12-01",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-26",
           "investors": [],
           "round": null
         }
@@ -3569,6 +3574,18 @@
         {
           "date": "2026-07-04",
           "investors": null,
+          "round": null
+        }
+      ]
+    },
+    "Royal Healthtech TTG": {
+      "count": 1,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "rounds": [
+        {
+          "date": "2026-12-26",
+          "investors": [],
           "round": null
         }
       ]
@@ -7858,9 +7875,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 98,
+      "count": 99,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -9220,9 +9237,9 @@
       "notes": []
     },
     "Tiêu dùng nội địa": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-08-30",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-26",
       "notes": []
     },
     "Token Compression Skepticism": {
@@ -9466,9 +9483,9 @@
       "notes": []
     },
     "Xuất khẩu": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-26",
       "notes": []
     },
     "Xuất khẩu công nghệ": {
