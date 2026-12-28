@@ -2546,6 +2546,18 @@
         }
       ]
     },
+    "Masterise Group": {
+      "count": 1,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "rounds": [
+        {
+          "date": "2026-12-28",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "Mattel": {
       "count": 1,
       "first_seen": "2026-11-16",
@@ -4154,9 +4166,9 @@
       ]
     },
     "Techcombank": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-28",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -4190,6 +4202,11 @@
         },
         {
           "date": "2026-11-16",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-28",
           "investors": [],
           "round": null
         }
@@ -4651,9 +4668,9 @@
       ]
     },
     "Vietcombank": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-28",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -4677,6 +4694,11 @@
         },
         {
           "date": "2026-11-16",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2026-12-28",
           "investors": [],
           "round": null
         }
@@ -7746,9 +7768,9 @@
       "notes": []
     },
     "Bất động sản": {
-      "count": 11,
+      "count": 12,
       "first_seen": "2026-07-31",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "notes": []
     },
     "Can thiệp ngoại hối": {
@@ -7902,9 +7924,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 100,
+      "count": 101,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -9180,9 +9202,9 @@
       "notes": []
     },
     "Thị trường chứng khoán": {
-      "count": 14,
+      "count": 15,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-28",
       "notes": []
     },
     "Thị trường dầu mỏ": {
