@@ -135,6 +135,18 @@
         }
       ]
     },
+    "ASCO": {
+      "count": 1,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "rounds": [
+        {
+          "date": "2026-12-29",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "ASML": {
       "count": 1,
       "first_seen": "2026-10-15",
@@ -887,6 +899,18 @@
           "date": "2026-07-17",
           "investors": "N/A",
           "round": "N/A"
+        }
+      ]
+    },
+    "Carnival Corp": {
+      "count": 1,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "rounds": [
+        {
+          "date": "2026-12-29",
+          "investors": [],
+          "round": null
         }
       ]
     },
@@ -3004,6 +3028,18 @@
         }
       ]
     },
+    "Norwegian Cruise Line Holdings": {
+      "count": 1,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "rounds": [
+        {
+          "date": "2026-12-29",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "NousResearch": {
       "count": 1,
       "first_seen": "2026-06-24",
@@ -3586,6 +3622,18 @@
         {
           "date": "2026-07-04",
           "investors": null,
+          "round": null
+        }
+      ]
+    },
+    "Royal Caribbean": {
+      "count": 1,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "rounds": [
+        {
+          "date": "2026-12-29",
+          "investors": [],
           "round": null
         }
       ]
@@ -5434,10 +5482,10 @@
       "last_seen": "2026-07-08"
     },
     "Bán dẫn": {
-      "count": 9,
-      "domain": "Công nghệ phần cứng",
+      "count": 10,
+      "domain": "Công nghệ",
       "first_seen": "2026-08-09",
-      "last_seen": "2026-11-11"
+      "last_seen": "2026-12-29"
     },
     "CBAM": {
       "count": 1,
@@ -6548,9 +6596,9 @@
       "notes": []
     },
     "Bán dẫn": {
-      "count": 13,
+      "count": 14,
       "first_seen": "2026-08-09",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-29",
       "notes": []
     },
     "C++ libraries": {
@@ -6596,9 +6644,9 @@
       "notes": []
     },
     "Chip AI": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-09-01",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-29",
       "notes": []
     },
     "Chip bán dẫn": {
@@ -7924,9 +7972,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 101,
+      "count": 102,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8422,9 +8470,9 @@
       "notes": []
     },
     "Kinh tế tư nhân": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-08-11",
-      "last_seen": "2026-08-11",
+      "last_seen": "2026-12-29",
       "notes": []
     },
     "Kinh tế vĩ mô": {
@@ -9472,9 +9520,9 @@
       "notes": []
     },
     "Tỷ giá": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-29",
       "notes": []
     },
     "Tỷ giá và ngoại hối": {
@@ -9604,9 +9652,9 @@
       "notes": []
     },
     "Địa chính trị": {
-      "count": 20,
+      "count": 21,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
       "notes": []
     },
     "Địa chính trị chuỗi cung ứng": {
