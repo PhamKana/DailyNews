@@ -818,6 +818,18 @@
         }
       ]
     },
+    "CIIC": {
+      "count": 1,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "rounds": [
+        {
+          "date": "2026-12-31",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
     "CJ Biomaterials": {
       "count": 1,
       "first_seen": "2026-08-14",
@@ -849,6 +861,18 @@
       "rounds": [
         {
           "date": "2026-08-13",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "CTCP Khoáng nóng Thanh Thủy": {
+      "count": 1,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "rounds": [
+        {
+          "date": "2026-12-31",
           "investors": [],
           "round": null
         }
@@ -7467,6 +7491,12 @@
       "last_seen": "2026-07-13",
       "notes": []
     },
+    "Tài sản mã hóa": {
+      "count": 1,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "notes": []
+    },
     "Tài sản số": {
       "count": 1,
       "first_seen": "2026-11-15",
@@ -8004,9 +8034,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 103,
+      "count": 104,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8994,9 +9024,9 @@
       "notes": []
     },
     "Quản trị rủi ro": {
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-07-26",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
       "notes": []
     },
     "Quản trị rủi ro danh mục": {
@@ -9282,9 +9312,9 @@
       "notes": []
     },
     "Thị trường chứng khoán": {
-      "count": 15,
+      "count": 16,
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
       "notes": []
     },
     "Thị trường dầu mỏ": {
@@ -9666,9 +9696,9 @@
       "notes": []
     },
     "Đầu tư công": {
-      "count": 27,
+      "count": 28,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "notes": []
     },
     "Đầu tư hạ tầng": {
