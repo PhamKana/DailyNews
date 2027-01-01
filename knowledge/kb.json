@@ -4767,9 +4767,9 @@
       ]
     },
     "Vietcombank": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -4798,6 +4798,11 @@
         },
         {
           "date": "2026-12-28",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2027-01-01",
           "investors": [],
           "round": null
         }
@@ -8034,9 +8039,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 104,
+      "count": 105,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8634,9 +8639,9 @@
       "notes": []
     },
     "Lạm phát": {
-      "count": 14,
+      "count": 15,
       "first_seen": "2026-07-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2027-01-01",
       "notes": []
     },
     "Lạm phát chi phí đẩy": {
@@ -9288,9 +9293,9 @@
       "notes": []
     },
     "Thương mại quốc tế": {
-      "count": 21,
+      "count": 22,
       "first_seen": "2026-08-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
       "notes": []
     },
     "Thương mại điện tử": {
@@ -9546,9 +9551,9 @@
       "notes": []
     },
     "Tăng trưởng kinh tế": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-08-12",
-      "last_seen": "2026-12-22",
+      "last_seen": "2027-01-01",
       "notes": []
     },
     "Tăng trưởng kinh tế vùng": {
