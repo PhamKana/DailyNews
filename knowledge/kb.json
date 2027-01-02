@@ -358,9 +358,9 @@
       ]
     },
     "Anthropic": {
-      "count": 13,
+      "count": 14,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-19",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -428,6 +428,11 @@
           "date": "2026-12-19",
           "investors": [],
           "round": null
+        },
+        {
+          "date": "2027-01-02",
+          "investors": [],
+          "round": null
         }
       ]
     },
@@ -475,9 +480,9 @@
       ]
     },
     "BIDV": {
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-11-16",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-07-19",
@@ -506,6 +511,23 @@
         },
         {
           "date": "2026-11-16",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2027-01-02",
+          "investors": [],
+          "round": null
+        }
+      ]
+    },
+    "BMW": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "rounds": [
+        {
+          "date": "2027-01-02",
           "investors": [],
           "round": null
         }
@@ -2057,12 +2079,17 @@
       ]
     },
     "Honda": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-07-29",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-07-29",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2027-01-02",
           "investors": [],
           "round": null
         }
@@ -2697,6 +2724,18 @@
           "date": "2026-06-23",
           "investors": null,
           "round": "Fundraise"
+        }
+      ]
+    },
+    "Mercedes-Benz": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "rounds": [
+        {
+          "date": "2027-01-02",
+          "investors": [],
+          "round": null
         }
       ]
     },
@@ -4008,9 +4047,9 @@
       ]
     },
     "SpaceX": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-07-24",
@@ -4044,6 +4083,11 @@
         },
         {
           "date": "2026-12-27",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2027-01-02",
           "investors": [],
           "round": null
         }
@@ -4331,9 +4375,9 @@
       ]
     },
     "Tesla": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-06-20",
@@ -4357,6 +4401,11 @@
         },
         {
           "date": "2026-12-27",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2027-01-02",
           "investors": [],
           "round": null
         }
@@ -4457,6 +4506,18 @@
         {
           "date": "2026-07-09",
           "investors": null,
+          "round": null
+        }
+      ]
+    },
+    "Toyota": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "rounds": [
+        {
+          "date": "2027-01-02",
+          "investors": [],
           "round": null
         }
       ]
@@ -4971,12 +5032,17 @@
       ]
     },
     "Vinatex": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-12-22",
+          "investors": [],
+          "round": null
+        },
+        {
+          "date": "2027-01-02",
           "investors": [],
           "round": null
         }
@@ -5921,10 +5987,10 @@
       "last_seen": "2026-06-19"
     },
     "SpaceX": {
-      "count": 2,
+      "count": 3,
       "domain": "Hàng không vũ trụ",
       "first_seen": "2026-08-26",
-      "last_seen": "2026-10-06"
+      "last_seen": "2027-01-02"
     },
     "Sản xuất khoáng sản": {
       "count": 1,
@@ -6465,9 +6531,9 @@
   },
   "tech": {
     "AI": {
-      "count": 23,
+      "count": 24,
       "first_seen": "2026-07-19",
-      "last_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "AI Agent Control": {
@@ -6777,9 +6843,9 @@
       "notes": []
     },
     "Công nghệ số": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-08-22",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Data Centers": {
@@ -7979,9 +8045,9 @@
       "notes": []
     },
     "Chuỗi cung ứng": {
-      "count": 10,
+      "count": 11,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Chuỗi cung ứng khoáng sản": {
@@ -8039,9 +8105,9 @@
       "notes": []
     },
     "Chính sách tiền tệ": {
-      "count": 105,
+      "count": 106,
       "first_seen": "2026-07-19",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Chính sách tài chính xanh": {
@@ -8114,6 +8180,12 @@
       "count": 1,
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-10",
+      "notes": []
+    },
+    "Công nghệ số": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Căng thẳng thương mại": {
@@ -9311,9 +9383,9 @@
       "notes": []
     },
     "Thị trường bất động sản": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-07-22",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Thị trường chứng khoán": {
@@ -9446,6 +9518,12 @@
       "count": 1,
       "first_seen": "2026-08-27",
       "last_seen": "2026-08-27",
+      "notes": []
+    },
+    "Tài sản cá nhân": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Tài sản mã hóa": {
